@@ -1,0 +1,1476 @@
+@import url(reset.css);
+
+* {
+  box-sizing: border-box;
+}
+
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+
+html {
+  font-family: "Lexend", sans-serif;
+  background-color: var(--background);
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+
+
+.header-logo img {
+  width: 100%;
+  height: auto;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+
+}
+
+main {
+  flex: 1;
+  padding: 0;
+  padding-top: 80px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+footer {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+footer div {
+  margin-bottom: 0
+}
+
+footer li {
+  list-style: none;
+}
+
+input[type="submit"] {
+  background-color: var(--footer-bottom);
+  border: 0;
+  padding: 1rem;
+  border-radius: 5px;
+  font-weight: bold;
+  color: var(--white)
+}
+
+
+input[type="submit"]:hover {
+  background-color: #edc883;
+}
+
+
+summary {
+  margin-bottom: 5px;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+
+:root {
+  --hover: #C5C1C5ff;
+  --background: #f1ece8;
+  --white: #FFFFFF;
+  --text: #000000;
+  --table-border: #C5C1C5;
+  --table-header-bg: #C5C1C5;
+  --table-header-text: #000000;
+  --table-row-bg: #ffffff;
+  --table-row-alt-bg: #cecece;
+  --table-row-hover: #EFEDEF;
+  --footer: #DDE7ED;
+  --footer-bottom: #ebb450;
+  --footer-link: #5c5c5f;
+  --foter-link-hover: #928f99;
+  --nav-background: #F4EBD7;
+  --accent-1: #f7a28d;
+  --accent-2: #e6e3eb;
+  --box-shadow: 2px 1px 6px 3px rgba(0, 0, 0, .05);
+  --figcaption: #69696c;
+  --link: #c48f82;
+  --hover: #a9a9a9;
+  --active: #b96956;
+  --visited: #58585a;
+  --nav-link: #4a4a4c;
+  --nav-hover: #928f99;
+  --social-media: #998fb5;
+}
+
+nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--nav-hover)
+}
+
+h1 {
+  font-size: 2rem;
+  font-weight: 900;
+  text-transform: capitalize;
+}
+
+h2 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-transform: capitalize;
+
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+
+}
+
+h4 {
+  font-size: 1rem;
+  font-weight: 500;
+  text-transform: capitalize;
+
+}
+
+h5 {
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: capitalize;
+
+}
+
+h6 {
+  font-size: 0.6rem;
+  font-weight: 300;
+  text-transform: capitalize;
+
+}
+
+p {
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+a {
+  white-space: nowrap;
+  /*prevents text from going to next line*/
+}
+
+header {
+  margin-bottom: 20px;
+  background-color: var(--footer-bottom);
+}
+
+.main-wrapper {
+  padding: 0 10px;
+}
+
+strong {
+  font-weight: bold;
+}
+
+section {
+  padding-bottom: 20px;
+}
+
+
+blockquote {
+  background-color: var(--white);
+  border-left: 15px solid var(--accent-1);
+  padding-left: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: var(--box-shadow)
+}
+
+blockquote p {
+  font-style: italic;
+}
+
+div {
+  margin-bottom: 15px;
+}
+
+ul li,
+ol li {
+  margin-left: 25px;
+}
+
+ol ul {
+  padding-left: 26px;
+}
+
+.topics li {
+  list-style: none;
+  margin-left: 0;
+  font-style: italic;
+}
+
+
+ol {
+  margin-bottom: 20px;
+}
+
+
+main a {
+  color: var(--text);
+  text-decoration: underline;
+  font-weight: bolder;
+}
+
+main a:hover {
+  color: var(--hover)
+}
+
+main a:active {
+  color: var(--active)
+}
+
+main a:visited {
+  color: var(--visited)
+}
+
+footer a {
+  color: var(--footer-link)
+}
+
+footer a:hover {
+  color: var(--foter-link-hover)
+}
+
+.social-media a {
+  color: var(--social-media)
+}
+
+/*lorem section*/
+.main-wrapper img {
+  display: block;
+  margin: auto;
+  padding: 10px 0;
+}
+
+.main-wrapper blockquote {
+  margin: 30px 0;
+}
+
+pre {
+  background-color: var(--accent-1);
+  padding: 10px;
+  border-radius: 8px;
+  box-shadow: var(--box-shadow)
+}
+
+.main-wrapper table {
+  margin: 20px auto;
+
+}
+
+.main-wrapper td,
+.main-wrapper th {
+  border: 3px solid var(--table-border);
+  padding: 5px;
+}
+
+.main-wrapper th {
+  background-color: var(--table-header-bg);
+  font-weight: bold;
+}
+
+.main-wrapper tr:nth-child(even) {
+  background-color: var(--table-row-bg);
+}
+
+.main-wrapper tr:nth-child(odd) {
+  background-color: var(--table-row-alt-bg);
+}
+
+
+iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  /*keeps video in 16 by 9 aspect ratio*/
+}
+
+.video-container {
+  width: 75%;
+  /*reduces the screen width*/
+  margin: 10px auto;
+}
+
+.homepage-hero {
+  margin-top: 20px;
+}
+
+
+.homepage-hero-left a {
+  display: inline-block;
+  /*a tag is inline element (takes up as much width as needed and no new lines) by default AND has no defined box. inline block fixes that (gives it a box but no new line).*/
+  padding: 10px 20px;
+  border-radius: 5px;
+  background-color: var(--white);
+  transition: all 0.5s ease-in-out;
+  color: var(--accent-1);
+  text-decoration: none;
+
+}
+
+.homepage-hero-left p {
+  margin-bottom: 20px;
+}
+
+.homepage-hero-left a:hover {
+  transform: scale(1.05);
+  background-color: var(--accent-2);
+}
+
+.math-formula {
+  margin-top: 30px;
+}
+
+@media (min-width:320px) {
+
+
+
+  footer {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  body {
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .image-divider img {
+    width: 100%;
+    height: auto;
+    max-width: 500px;
+  }
+
+  figure {
+    margin: auto;
+    text-align: center;
+  }
+
+  figcaption {
+    font-style: italic;
+    color: var(--figcaption)
+  }
+
+  /*nav header*/
+
+  .header-logo {
+    max-width: 50px;
+    transform: translate(20px, 10px);
+  }
+
+  .nav-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000
+  }
+
+  #nav {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 100%;
+  }
+
+  #nav-toggle {
+    display: inline-block;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0;
+  }
+
+
+  #nav.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--text);
+  }
+
+  #nav ul {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .header-nav-link a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+
+  /*hero section*/
+
+  .homepage-hero,
+  .budgeting-hero,
+  .investing-hero,
+  .tax-hero,
+  .debt-hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .homepage-hero-right div {
+    background-color: #bcb6b0;
+    margin: 1rem;
+    box-shadow: var(--box-shadow);
+    padding: 10px;
+    text-align: center;
+
+  }
+
+
+  .topics li .fa-check {
+    margin-right: 8px;
+  }
+
+  /*budgeting*/
+  .tools h2 {
+    margin-bottom: 20px;
+  }
+
+  .tools-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr;
+  }
+
+  /*table*/
+
+
+
+  .why-invest ul,
+  .why-invest h3 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .why-invest li {
+    list-style: none;
+  }
+
+
+  .expense-table,
+  .investing-table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+    margin-bottom: 10px;
+
+  }
+
+  .expense-table th,
+  .expense-table td,
+  .investing-table th,
+  .investing-table td {
+    padding: 5px;
+    /*large padding caused it to extend pass viewport*/
+    border: 1px solid var(--table-header-bg);
+    text-align: left;
+  }
+
+  .expense-table thead,
+  .investing-table thead {
+    background-color: var(--white);
+    font-weight: bold;
+  }
+
+  .expense-table tbody tr:nth-child(odd),
+  .investing-table tbody tr:nth-child(odd) {
+    background-color: var(--table-row-bg);
+  }
+
+  .expense-table tbody tr:nth-child(even),
+  .investing-table tbody tr:nth-child(even) {
+    background-color: var(--table-row-alt-bg);
+  }
+
+  .expense-table tbody tr:hover,
+  investing-table tbody tr:hover {
+    background-color: var(--hover)
+  }
+
+  .budgeting-tools a {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: var(--white);
+    transition: all var(--white) 0.5s ease;
+    display: inline-block;
+  }
+
+
+  .free-resource a,
+  .almost-free-resource a {
+    display: block;
+    width: 100%;
+    margin: auto;
+    text-decoration: none;
+    margin-bottom: 20px;
+    box-shadow: var(--box-shadow);
+    color: var(--text)
+  }
+
+  .budgeting-tools a:hover {
+    background-color: var(--accent-2);
+    transform: scale(1.05);
+  }
+
+
+
+  /*debt to income section*/
+  .problem-debt p:nth-of-type(n+2) {
+    text-align: center;
+  }
+
+
+
+  /*footer section*/
+  footer {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+
+  .footer-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+    background-color: var(--footer);
+    text-align: center;
+    width: 100%;
+    /* takes up entire width viewport*/
+  }
+
+  .footer-links {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-links li {
+    margin-bottom: 8px;
+    margin-left: 0;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+  }
+
+  .social-media a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 2rem;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: var(--footer-bottom);
+    text-align: center;
+  }
+
+
+  /*newsletter signup*/
+
+  form {
+    background-color: var(--white);
+    padding: 10px;
+    box-shadow: 2px 1px 6px 3px rgba(0, 0, 0, .05);
+    max-width: 400px;
+    margin: auto;
+    border-radius: 8px;
+  }
+
+  .newsletter-container {
+    display: flex;
+    flex-direction: column;
+
+  }
+
+
+
+  .newsletter-container #email {
+    height: 40px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  input[type="submit"] {
+    background-color: var(--footer-bottom);
+    border: 0;
+    padding: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    color: var(--white)
+  }
+
+
+
+  /*investing section*/
+
+  .account-type {
+    margin-top: 30px;
+  }
+
+  .account-type ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    margin-bottom: 30px;
+  }
+
+
+  /*image carousel*/
+
+  .splide__track {
+    background-color: var(--white);
+    box-shadow: var(--box-shadow);
+  }
+
+  .splide__slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .splide__slide img {
+    width: 100%;
+    height: auto;
+    -o-object-fit: contain;
+    object-fit: contain;
+    max-height: 200px;
+    padding: 10px 0;
+  }
+
+  .splide__slide h3 {
+    text-align: center;
+  }
+}
+
+@media (min-width:768px) {
+
+
+
+  footer {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  body {
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .image-divider img {
+    width: 100%;
+    height: auto;
+  }
+
+  figure {
+    margin: auto;
+    text-align: center;
+  }
+
+  figcaption {
+    font-style: italic;
+    color: var(--figcaption)
+  }
+
+  /*nav header*/
+
+  .header-logo {
+    max-width: 50px;
+    transform: translate(30px, 10px);
+    /*shorthand (right, down)*/
+  }
+
+
+  .nav-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000
+  }
+
+  #nav {
+    display: none;
+    width: 100%;
+    position: absolute;
+    top: 100%;
+  }
+
+  #nav-toggle {
+    display: inline-block;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0;
+  }
+
+
+  #nav.active {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--nav-background);
+  }
+
+  .header-nav-link a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+
+  /*hero section*/
+
+  .homepage-hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .homepage-hero-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+  }
+
+  .homepage-hero-right div {
+    background-color: #bcb6b0;
+    margin: 1rem;
+    padding: 10px;
+    text-align: center;
+  }
+
+  .budgeting-hero,
+  .investing-hero,
+  .tax-hero,
+  .debt-hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topics li .fa-check {
+    margin-right: 8px;
+  }
+
+  /*budgeting*/
+  .tools h2 {
+    margin-bottom: 20px;
+  }
+
+  .tools-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+  }
+
+  /*table*/
+  .expense {
+    display: flex;
+    justify-content: space-around;
+  }
+
+
+
+  .why-invest ul,
+  .why-invest h3 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .why-invest li {
+    list-style: none;
+  }
+
+  .expense {
+    display: flex;
+    justify-content: space-around;
+  }
+
+
+  .expense-table,
+  .investing-table {
+    display: block;
+    width: 90%;
+    max-width: 100%;
+    margin: auto;
+    margin-bottom: 10px;
+
+  }
+
+  .expense-table th,
+  .expense-table td,
+  .investing-table th,
+  .investing-table td {
+    padding: 5px;
+    /*large padding caused it to extend pass viewport*/
+    border: 1px solid var(--table-header-bg);
+    text-align: left;
+  }
+
+  .expense-table thead,
+  .investing-table thead {
+    background-color: var(--white);
+    font-weight: bold;
+  }
+
+  .expense-table tbody tr:nth-child(odd),
+  .investing-table tbody tr:nth-child(odd) {
+    background-color: var(--table-row-bg);
+  }
+
+  .expense-table tbody tr:nth-child(even),
+  .investing-table tbody tr:nth-child(even) {
+    background-color: var(--table-row-alt-bg);
+  }
+
+  .expense-table tbody tr:hover,
+  investing-table tbody tr:hover {
+    background-color: var(--hover)
+  }
+
+  .budgeting-tools a {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: var(--white);
+    transition: var(--white) 0.5s ease;
+
+  }
+
+
+  .free-resource a,
+  .almost-free-resource a {
+    display: block;
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    margin: auto;
+    text-decoration: none;
+    margin-bottom: 20px;
+    box-shadow: var(--box-shadow);
+    color: var(--text)
+  }
+
+  .budgeting-tools a:hover {
+    background-color: var(--accent-2);
+    transform: scale(1.05);
+
+  }
+
+  iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    /*keeps video in 16 by 9 aspect ratio*/
+  }
+
+  .common-deductions-credits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+
+
+  /*debt to income section*/
+  .problem-debt p:nth-of-type(n+2) {
+    text-align: center;
+  }
+
+
+
+  /*footer section*/
+  footer {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 20px;
+    padding: 20px 0;
+    background-color: var(--footer);
+    text-align: center;
+    width: 100%;
+    /* takes up entire width viewport*/
+  }
+
+  .footer-links {
+    width: 100%;
+  }
+
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+  }
+
+  .social-media a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 1.8rem;
+  }
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: var(--footer-bottom);
+    text-align: center;
+  }
+
+
+  /*newsletter signup*/
+
+  form {
+    background-color: var(--white);
+    padding: 10px;
+    box-shadow: 2px 1px 6px 3px rgba(0, 0, 0, .05);
+    max-width: 400px;
+    margin: auto;
+    border-radius: 8px;
+  }
+
+  .newsletter-container {
+    display: flex;
+    flex-direction: column;
+
+  }
+
+
+
+  .newsletter-container #email {
+    height: 40px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  input[type="submit"] {
+    background-color: var(--footer-bottom);
+    border: 0;
+    padding: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    color: var(--white)
+  }
+
+
+
+  /*investing section*/
+
+  .account-type {
+    margin-top: 30px;
+  }
+
+  .account-type ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    margin-bottom: 30px;
+  }
+
+
+  /*image carousel*/
+
+  .splide__track {
+    background-color: var(--white);
+    box-shadow: var(--box-shadow);
+  }
+
+  .splide__slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .splide__slide img {
+    width: 100%;
+    height: auto;
+    -o-object-fit: contain;
+    object-fit: contain;
+    max-height: 200px;
+    padding: 10px 0;
+  }
+
+  .splide__slide h3 {
+    text-align: center;
+  }
+}
+
+@media (min-width:1024px) {
+
+
+
+  footer {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+  }
+
+
+  body {
+    margin: 0;
+    line-height: 1.6;
+  }
+
+  .image-divider img {
+    width: 100%;
+    height: auto;
+  }
+
+  figure {
+    margin: auto;
+    text-align: center;
+  }
+
+  figcaption {
+    font-style: italic;
+    color: var(--figcaption)
+  }
+
+  /*nav header*/
+
+  .nav-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 75px;
+    z-index: 1000
+  }
+
+  .header-logo {
+    max-width: 75px;
+    transform: translateX(30px);
+    transform: translateY(10px);
+  }
+
+  #nav {
+    display: flex;
+    position: static;
+    /*becomes normal flow, doesn't go below*/
+    justify-content: flex-end;
+  }
+
+  #nav a {
+    margin-right: 10px;
+  }
+
+  #nav-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 2.5rem;
+    margin-bottom: 0;
+  }
+
+
+  .header-nav-link a {
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 600;
+  }
+
+
+  /*hero section*/
+
+  .homepage-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+
+  .homepage-hero-right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    text-align: center;
+
+  }
+
+  .homepage-hero-right div {
+    background-color: #A49C8C;
+    margin: 1rem;
+    box-shadow: var(--box-shadow);
+    padding: 10px;
+    text-align: center;
+    position: relative;
+    border-radius: 10px;
+
+  }
+
+  .homepage-hero-right div:after {
+
+    /*https://projects.verou.me/bubbly/   creating the little triangle thing on the speech*/
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 25%;
+    width: 0;
+    height: 0;
+    border: 50px solid transparent;
+    border-right-color: #A49C8C;
+    border-left: 0;
+    border-top: 0;
+    margin-top: -20px;
+    margin-left: -40px;
+  }
+
+
+
+  .budgeting-hero,
+  .investing-hero,
+  .tax-hero,
+  .debt-hero {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .topics li .fa-check {
+    margin-right: 8px;
+  }
+
+  /*budgeting*/
+  .tools h2 {
+    margin-bottom: 20px;
+  }
+
+  .tools-container {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+  }
+
+  /*table*/
+  .why-invest ul,
+  .why-invest h3 {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+
+  .why-invest li {
+    list-style: none;
+  }
+
+
+  .expense {
+    display: flex;
+    justify-content: space-around;
+  }
+
+
+  .main-wrapper .expense-table,
+  .investing-table {
+    display: block;
+    width: 90%;
+    max-width: 100%;
+    margin: auto;
+    margin-bottom: 10px;
+
+
+  }
+
+  #investing-table {
+    margin-right: 0
+  }
+
+
+
+  .expense-table th,
+  .expense-table td,
+  .investing-table th,
+  .investing-table td {
+    padding: 5px;
+    /*large padding caused it to extend pass viewport*/
+    border: 1px solid var(--table-header-bg);
+    text-align: left;
+  }
+
+  .expense-table thead,
+  .investing-table thead {
+    background-color: var(--white);
+    font-weight: bold;
+  }
+
+  .expense-table tbody tr:nth-child(odd),
+  .investing-table tbody tr:nth-child(odd) {
+    background-color: var(--table-row-bg);
+  }
+
+  .expense-table tbody tr:nth-child(even),
+  .investing-table tbody tr:nth-child(even) {
+    background-color: var(--table-row-alt-bg);
+  }
+
+  .expense-table tbody tr:hover,
+  .investing-table tbody tr:hover {
+    background-color: var(--hover)
+  }
+
+  .budgeting-tools a {
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: var(--white);
+    transition: all 0.5s ease-in-out;
+    display: inline-block
+  }
+
+  .budgeting-tools a:hover {
+    transform: scale(1.05);
+    background-color: var(--accent-2);
+  }
+
+
+  .free-resource a,
+  .almost-free-resource a {
+    display: block;
+    width: -webkit-max-content;
+    width: -moz-max-content;
+    width: max-content;
+    margin: auto;
+    text-decoration: none;
+    margin-bottom: 20px;
+    box-shadow: var(--box-shadow);
+    color: var(--text)
+  }
+
+
+
+  iframe {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    /*keeps video in 16 by 9 aspect ratio*/
+  }
+
+  .common-deductions-credits {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+  }
+
+
+  /*debt to income section*/
+  .problem-debt p:nth-of-type(n+2) {
+    text-align: center;
+  }
+
+
+
+  /*footer section*/
+  footer {
+    width: 100%;
+    margin-top: 30px;
+  }
+
+
+  .footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr;
+    gap: 20px;
+    padding: 20px 0;
+    background-color: var(--footer);
+    text-align: center;
+    width: 100%;
+    /* takes up entire width viewport*/
+  }
+
+  .footer-links {
+    width: 100%;
+  }
+
+  .footer-links li {
+    margin-bottom: 8px;
+  }
+
+  .footer-links a {
+    text-decoration: none;
+  }
+
+  .social-media {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+  }
+
+  .social-media a {
+    margin-right: 10px;
+    text-decoration: none;
+    font-size: 1.5rem;
+  }
+
+  .debt-pmt-strat {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 20px;
+    margin-bottom: 0;
+  }
+
+  .debt-mentality {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dave-ramsey {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+  }
+
+
+  .footer-bottom {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    background-color: var(--footer-bottom);
+    text-align: center;
+  }
+
+
+  /*newsletter signup*/
+
+  form {
+    background-color: var(--white);
+    padding: 10px;
+    box-shadow: 2px 1px 6px 3px rgba(0, 0, 0, .05);
+    max-width: 400px;
+    margin: auto;
+    border-radius: 8px;
+  }
+
+  .newsletter-container {
+    display: flex;
+    flex-direction: column;
+
+  }
+
+
+
+
+
+  .newsletter-container #email {
+    height: 40px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    text-align: center;
+  }
+
+  input[type="submit"] {
+    background-color: var(--footer-bottom);
+    border: 0;
+    padding: 1rem;
+    border-radius: 5px;
+    font-weight: bold;
+    color: var(--white)
+  }
+
+
+
+  /*investing section*/
+
+  .account-type {
+    margin-top: 30px;
+  }
+
+  .account-type ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    margin-bottom: 30px;
+  }
+
+
+  .four-paragraphs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+  }
+
+
+  /*image carousel*/
+
+  .splide__track {
+    background-color: var(--white);
+    box-shadow: var(--box-shadow);
+  }
+
+  .splide__slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+  }
+
+  .splide__slide img {
+    width: 100%;
+    height: auto;
+    -o-object-fit: contain;
+    object-fit: contain;
+    max-height: 200px;
+    padding: 10px 0;
+  }
+
+  .splide__slide h3 {
+    text-align: center;
+  }
+
+
+
+}

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/stylesheet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="../../images/favicon_io/favicon.ico"
+    />
+    <title>Budgeting</title>
+    <script defer src="../../javascript/script.js"></script>
+  </head>
+  <body>
+    <header class="nav-header">
+      <div class="header-logo">
+        <!-- add logo after -->
+        <a href="../../html/index.html">
+          <img src="../../images/LOGO.png" alt="logo" />
+        </a>
+      </div>
+
+      <button id="nav-toggle" onclick="openLinks()">☰</button>
+
+      <nav id="nav">
+        <a href="../index.html">Home</a>
+        <a href="../../html/budgeting/index.html">Budgeting</a>
+        <a href="../../html/investing/index.html">Investing</a>
+        <a href="../../html/taxes/index.html">Taxes</a>
+        <a href="../../html/debt/index.html">Debt</a>
+        <a href="../../html/lorem/index.html">Lorem</a>
+      </nav>
+    </header>
+    <main>
+      <div class="main-wrapper">
+        <section class="budgeting-hero">
+          <h1>Budgeting</h1>
+          <p>
+            This guide will discuss what a budget is, how to track income and
+            expenses, simple methods you can try, and tools to help you build a
+            budget.
+          </p>
+        </section>
+        <div class="video-container">
+          <iframe
+            src="https://www.youtube.com/embed/3pslPbfpnzk?si=HeslPc_4pxWhycJs"
+            title="YouTube video player"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <section class="income-expense">
+          <h2>Income and Expenses</h2>
+
+          <div class="income-vs-expense">
+            <h3>Income</h3>
+            <p>
+              List your monthly take home pay (after tax) and include any side
+              income. If your income changes monthly, use an average.
+            </p>
+
+            <h3>Expenses</h3>
+            <p>
+              Pull up your bank and credit statements for the last three to six
+              months. Start categorizing your purchases.
+            </p>
+          </div>
+
+          <p>
+            You mainly have two types of expenses: fixed or variable. Fixed
+            stays the same each month. Theses include rent, subscriptions, phone
+            bills, etc. Variable expenses change month to month, and may include
+            things like your grocery and discretionary spending.
+          </p>
+
+          <h2>Example Of Expenses</h2>
+          <div class="expense">
+            <table class="expense-table">
+              <thead>
+                <tr>
+                  <th>Fixed Expenses</th>
+                  <th>Variable Expenses</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Rent or Mortgage Payment</td>
+                  <td>Groceries and Household Supplies</td>
+                </tr>
+                <tr>
+                  <td>Car Payment/Lease</td>
+                  <td>Emergency Repairs</td>
+                </tr>
+                <tr>
+                  <td>Insurance (Health, Car, Home)</td>
+                  <td>Dining Out and Takeaway</td>
+                </tr>
+                <tr>
+                  <td>Loan Payments (tuition, auto, credit card, etc.)</td>
+                  <td>Transportation (Gas, Public Transit, Rideshare)</td>
+                </tr>
+                <tr>
+                  <td>Subscription Services (Streaming, Gym, Software)</td>
+                  <td>Fun stuff (hobbies, entertainment, etc.)</td>
+                </tr>
+                <tr>
+                  <td>Taxes</td>
+                  <td>Clothing and Personal Care</td>
+                </tr>
+                <tr>
+                  <td>Cell Phone Plan</td>
+                  <td>Vacations</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <p>
+            From there you get a baseline on how much you typically spend. Once
+            you've organized everything, you can start making cuts and adjust
+            your spending accordingly.
+          </p>
+        </section>
+
+        <section class="budgeting-tools">
+          <article class="free-resource">
+            <h2>Free Budget Spreadsheet</h2>
+            <p>
+              A simple google spreadsheet where you manually input income and
+              expenses. You get to see if you overspend and it'll calculate your
+              discretionary spending for the day.
+            </p>
+            <a
+              href="https://docs.google.com/spreadsheets/d/1lidF4QyM-9Qo9IqNa59gwWvqK-qeJhZj4pZbS2zCZJA/edit?usp=sharing"
+              target="_blank"
+              >Get Started</a
+            >
+          </article>
+
+          <article class="almost-free-resource">
+            <h2>YNAB</h2>
+            <div class="video-container">
+              <iframe
+                src="https://www.youtube.com/embed/CFXIJcyv-Pc?si=mWRz3Msk_O9n20KU"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p>
+              YNAB connects to your bank account. Every time you get paid, you
+              assign the money to a category and its target until theres nothing
+              left. As you spend money, you can track it in the app or import
+              from the bank. Every month, it'll give you a a report to see how
+              you're doing.
+            </p>
+            <a href="https://www.ynab.com/" target="_blank">Get Started</a>
+          </article>
+
+          <article class="almost-free-resource">
+            <h2>Monarch Money</h2>
+            <div class="video-container">
+              <iframe
+                src="https://www.youtube.com/embed/KpB_SgsBFd8?si=86eeC26ldUaOt0gr"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+            <p>
+              Like YNAB, Monarch helps you track you expenses. It also takes it
+              a bit further as it accounts for investments and other assets.
+              Monarach is also more automated than YNAB, so theres less manual
+              entries needed.
+            </p>
+
+            <a href="https://www.monarch.com/" target="_blank">Get Started</a>
+          </article>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../../html/index.html">Home</a></li>
+            <li><a href="../../html/investing/index.html">Investing</a></li>
+            <li><a href="../../html/budgeting/index.html">Budgeting</a></li>
+            <li><a href="../../html/investing/index.html">Investing</a></li>
+            <li><a href="../../html/debt/index.html">Debt</a></li>
+            <li><a href="../../html/Lorem/index.html">Lorem</a></li>
+          </ul>
+        </div>
+
+        <form action="#" method="post">
+          <div class="newsletter-container">
+            <h1>Join My Newsletter</h1>
+            <p>Please enter your email to join</p>
+
+            <label for="email"></label>
+            <input
+              type="text"
+              placeholder="Enter Email"
+              name="email"
+              id="email"
+              required
+            />
+
+            <input type="submit" value="Sign Up" />
+          </div>
+        </form>
+
+        <div class="social-media">
+          <div class="social-media-container">
+            <h4>Follow Us</h4>
+            <a href="#" class="fa-brands fa-facebook"></a>
+            <a href="#" class="fa-brands fa-x-twitter"></a>
+            <a href="#" class="fa-brands fa-instagram"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <h5>Benjamin Young</h5>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../../css/stylesheet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+     <link rel="icon" type="image/x-icon" href="../../images/favicon_io/favicon.ico">
+    <title>Investing</title>
+    <script defer src="../../javascript/script.js"></script>
+
+    <script defer src="../../javascript/splide-4.1.3/splide-4.1.3/dist/js/splide.min.js"></script>
+
+    <!-- Link to the file hosted on your server, -->
+<link rel="stylesheet" href="../../javascript/splide-4.1.3/splide-4.1.3/dist/css/splide.min.css">
+
+
+  </head>
+  <body>
+    <header class="nav-header">
+      <div class="header-logo">
+        <!-- add logo after -->
+        <a href="index.html"> <img src="../../images/LOGO.png" alt="logo" /> </a>
+      </div>
+
+      <button id="nav-toggle" onclick="openLinks()">☰</button>
+
+      <nav id="nav">
+        <a href="../index.html">Home</a>
+        <a href="../../html/budgeting/index.html">Budgeting</a>
+        <a href="../../html/investing/index.html">Investing</a>
+        <a href="../../html/taxes/index.html">Taxes</a>
+        <a href="../../html/debt/index.html">Debt</a>
+        <a href="../../html/lorem/index.html">Lorem</a>
+      </nav>
+    </header>
+    <main>
+
+        <!--  add wrapper in main. you control whats inside in main, NOT <main> itself. -->
+        <div class="main-wrapper">
+      <section class="investing-hero">
+        <h1>Investing</h1>
+        <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/I81xqr8HzBE?si=JY7il_I-_tFmJfCM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      </section>
+
+      <section class="why-invest">
+        <h2>Why Invest?</h2>
+        <p>
+          <strong>To beat inflation.</strong> Over time, the price of goods
+          rise.
+        </p>
+        <p>
+          While a savings account may give 1% in interest, but prices go up by
+          5%, your cash is essentially losing value over time.
+        </p>
+        <p>A dollar today is not a dollar tommorow.</p>
+
+        <p>
+          To combat this, you need to utilize the power of investing and
+          compound interest
+        </p>
+
+        <h2>Compound interest</h2>
+        <p>
+          When you invest, you will get a higher return on your investment,
+          compared to keeping your money in a savings account.
+        </p>
+
+        <p>
+          Over time, you will get interest, and that interest will start earning
+          more interest.
+        </p>
+
+        <blockquote>
+          <p>
+            Compound interest is the eighth wonder of the world. He who
+            understands it, earns it … he who doesn’t … pays it.
+          </p>
+          — <cite>Warren Buffett</cite>
+        </blockquote>
+
+        <h3>the power of compound interest</h3>
+        <ul>
+          <li>Initial Investment: $5000</li>
+          <li>Annual Contribution: $1200</li>
+          <li>Savings rate: 2.5%</li>
+          <li>Investing rate: 7%</li>
+        </ul>
+
+        <div class="invest-table-container">
+        <table class="investing-table" id="invest-table"> 
+          <thead>
+            <tr>
+              <th>Year</th>
+              <th>Total Cash Invested</th>
+              <th>Savings Value (with 2.5% HISA)</th>
+              <th>Investing (at a 7% annual return)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>5</td>
+              <td>$11,000</td>
+              <td>$11,965</td>
+              <td>$13,914</td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>$17,000</td>
+              <td>$19,844</td>
+              <td>$26,415</td>
+            </tr>
+            <tr>
+              <td>15</td>
+              <td>$23,000</td>
+              <td>$28,760</td>
+              <td>$43,950</td>
+            </tr>
+            <tr>
+              <td>20</td>
+              <td>$29,000</td>
+              <td>$38,847</td>
+              <td>$68,543</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+      <section class="registered-accounts">
+        <h2>The Different Types of registered accounts</h2>
+        <details name="register-account-info">
+          <summary>Tax-Free Savings Account (TFSA)</summary>
+          <div class="account-type">
+            <p>
+              A
+              <a
+                href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account.html"
+                >TFSA</a
+              >
+              is a registered savings account. However, you can hold investments
+              as well. Any income or profit you generate in TFSA is tax-free.
+            </p>
+            <ul>
+              <li>
+                Annual contriubtion limit of $7000, for 2025. This also depends
+                on when you had turned 18, as you could possibly put more in.
+              </li>
+              <li>Leftover contributions can be used next year.</li>
+              <li>Can hold cash, mutual funds, stocks, GICs, and bonds.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="register-account-info">
+          <summary>Registered Retirement Savings Plan (RRSP)</summary>
+          <div class="account-type">
+            <p>
+              The main idea of a
+              <a
+                href="https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/registered-retirement-savings-plan-rrsp.html"
+                >RRSP</a
+              >
+              is that you get a tax deduction now (Higher tax bracket), and
+              ideally pay in retirement (lower tax bracket)
+            </p>
+            <ul>
+              <li>
+                The contribution is based on a percentage of your income of the
+                <strong>previous year</strong>, which is usually 18% or a
+                maximun of $32,490.
+              </li>
+              <li>Leftover contribtions can be used next year.</li>
+              <li>Any money withdrawn is added to your taxable income.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details name="register-account-info">
+          <summary>First Home Savings Account (FHSA)</summary>
+          <div class="account-type">
+            <p>
+              The FHSA is registered account that helps first-time homebuyers.
+              It's like a RRSP as you are able to deduct the FHSA amount towards
+              your taxable income. Withdrawals are tax-free if used for a first
+              home.
+            </p>
+            <ul>
+              <li>
+                Can contribute $8000 per year, up to a total amount of $40,000.
+              </li>
+              <li>
+                Unused contriubtion room can be carried forward to the next
+                year.
+              </li>
+              <li>
+                Withdrawal valid if used in 15 years from the time of opening
+                account to buying a home
+              </li>
+              <li>Assets to hold in FHSA include cash, stocks, ETFS, GICs, and mutual funds.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+
+<section id="image-carousel" class="splide" aria-label="Canadian Finance Youtubers">
+    <h2>Top Canadian Personal Finance Youtubers</h2>
+  <div class="splide__track">
+		<ul class="splide__list">
+			<li class="splide__slide">
+				<img src="../../images/ben felix.png" alt="ben felix image">
+                <h3>
+					Ben Felix
+				</h3>
+			</li>
+			<li class="splide__slide">
+				<img src="../../images/the plain bagel.jpeg" alt="the plain bagel image">
+                <h3>
+					The Plain Bagel
+				</h3>
+			</li>
+			<li class="splide__slide">
+				<img src="../../images/brandon_beavis_no_back.png" alt="brandon beavis image">
+                <h3>
+					Brandon Beavis
+				</h3>
+			</li>
+            <li class="splide__slide">
+				<img src="../../images/canadian_in_a_t_shirt.png" alt="canadian in a t shirt image">
+                <h3>
+					Canadian in a t-shirt
+				</h3>
+			</li>
+            <li class="splide__slide">
+				<img src="../../images/jessica-moorhouse.png" alt="jessica moorhouse image">
+                <h3>
+					Jessica Moorhouse
+				</h3>
+			</li>
+		</ul>
+  </div>
+</section>
+</div>
+
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../../html/index.html">Home</a></li>
+            <li><a href="../../html/investing/index.html">Investing</a></li>
+            <li><a href="../../html/budgeting/index.html">Budgeting</a></li>
+            <li><a href="../../html/investing/index.html">Investing</a></li>
+            <li><a href="../../html/debt/index.html">Debt</a></li>
+            <li><a href="../../html/Lorem/index.html">Lorem</a></li>
+          </ul>
+        </div>
+
+        <form action="#" method="post">
+          <div class="newsletter-container">
+            <h1>Join My Newsletter</h1>
+            <p>Please enter your email to join</p>
+
+            <label for="email"></label>
+            <input
+              type="text"
+              placeholder="Enter Email"
+              name="email"
+              id="email"
+              required
+            />
+
+            <input type="submit" value="Sign Up" />
+          </div>
+        </form>
+
+         <div class="social-media">
+            <div class="social-media-container">
+          <a href="#" class="fa-brands fa-facebook"></a>
+          <a href="#" class="fa-brands fa-x-twitter"></a>
+          <a href="#" class="fa-brands fa-instagram"></a>
+        </div>
+      </div>
+</div>
+
+
+      <div class="footer-bottom">
+        <h5>Benjamin Young</h5>
+      </div>
+    </footer>
+
+       <script>
+  document.addEventListener( 'DOMContentLoaded', function () {
+    new Splide( '#image-carousel' ).mount();
+  } );
+</script>
+  </body>
+</html>

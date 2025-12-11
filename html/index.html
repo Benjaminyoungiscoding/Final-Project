@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/stylesheet.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+      <link rel="icon" type="image/x-icon" href="../images/favicon_io/favicon.ico">
+
+    <title>Home</title>
+    <script src="../javascript/script.js"></script>
+  </head>
+  <body>
+    <header class="nav-header">
+      <div class="header-logo">
+        <!-- add logo after -->
+        <a href="index.html"> <img src="../images/LOGO.png" alt="logo" /> </a>
+      </div>
+
+      
+      <button id="nav-toggle" onclick="openLinks()">☰</button>
+
+      <nav id="nav">
+      
+        <a href="index.html">Home</a>
+        <a href="../html/budgeting/index.html">Budgeting</a>
+        <a href="../html/investing/index.html">Investing</a>
+        <a href="../html/taxes/index.html">Taxes</a>
+        <a href="../html/debt/index.html">Debt</a>
+        <a href="../html/lorem/index.html">lorem</a>
+        
+      </nav>
+    </header>
+    <main>
+      <div class="main-wrapper">
+        <section class="homepage-hero">
+          <div class="homepage-hero-left">
+            <h1>Financial knowledge for young professionals </h1>
+            <p>
+              This is the all-in-one
+             resource guide to understanding personal finance.
+            </p>
+            <!-- button will link to budget section -->
+            <a href="../html/budgeting/index.html">Build A Budget</a>
+          </div>
+          <div class="homepage-hero-right">
+            <div>
+            <ul class="topics">
+              <li><i class="fa-solid fa-check"></i>Budgeting basics</li>
+              <li><i class="fa-solid fa-check"></i>Beginner investing</li>
+              <li><i class="fa-solid fa-check"></i>How taxes work</li>
+              <li><i class="fa-solid fa-check"></i>Managing debt</li>
+            </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="tools">
+          <div>
+            <h2>Useful Personal Finance Tools</h2>
+
+            <div class="tools-container">
+              <article class="tool-budget">
+                <h4>
+                  <a
+                    href="https://itools-ioutils.fcac-acfc.gc.ca/BP-PB/budget-planner-tool"
+                    target="_blank"
+                    >Budget Planner Tool
+                  </a>
+                </h4>
+                <p>
+                  Create a simple budget. Compare yourself to the average
+                  Canadian.
+                </p>
+              </article>
+
+              <article class="tool-budget">
+                <h4>
+                  <a
+                    href="https://www.getsmarteraboutmoney.ca/calculators/compound-interest-calculator/"
+                    target="_blank"
+                    >Compound Interest Calculator
+                  </a>
+                </h4>
+                <p>Understand how compound interest grows over time.</p>
+              </article>
+
+              <article class="tool-budget">
+                <h4>
+                  <a
+                    href="https://itools-ioutils.fcac-acfc.gc.ca/ACT-OCC/SearchFilter-eng.aspx"
+                    target="_blank"
+                    >Bank Account Comparison Tool</a
+                  >
+                </h4>
+                <p>
+                  Find and compare bank accounts based on monthly fees and other
+                  criteria.
+                </p>
+              </article>
+
+              <article class="tool-budget">
+                <h4>
+                  <a
+                    href="https://ised-isde.canada.ca/site/vllc/en/lease-loan-calculator/calculators?lang=eng"
+                    target="_blank"
+                    >Vehicle Loan and Lease Calculator</a
+                  >
+                </h4>
+                <p>
+                See the costs of lease/loaning a vehicle. 
+                </p>
+              </article>
+
+              <article class="tool-budget">
+                <h4>
+                  <a
+                    href="https://itools-ioutils.fcac-acfc.gc.ca/MQ-HQ/MQ-EAPH-eng.aspx"
+                    target="_blank"
+                    >Mortgage Qualifier Tool</a
+                  >
+                </h4>
+                <p>
+                  Calculate if you qualify for a mortage based on your income and expenses.
+                </p>
+              </article>
+
+
+              <article class="tool-budget">
+                <h4>
+                  <a
+                    href="https://itools-ioutils.fcac-acfc.gc.ca/CCCT-OCCC/SearchFilter-eng.aspx"
+                    target="_blank"
+                    >Credit Card Comparision Tool</a
+                  >
+                </h4>
+                <p>
+                  Calculate if you qualify for a mortage based on your income and expenses.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-container">
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="../html/index.html">Home</a></li>
+            <li><a href="../html/investing/index.html">Investing</a></li>
+            <li><a href="../html/budgeting/index.html">Budgeting</a></li>
+            <li><a href="../html/investing/index.html">Investing</a></li>
+            <li><a href="../html/taxes/index.html">Taxes</a></li>
+            <li><a href="../html/debt/index.html">Debt</a></li>
+                        <li><a href="../html/Lorem/index.html">Lorem</a></li>
+
+          </ul>
+        </div>
+
+        <form action="#" method="post">
+          <div class="newsletter-container">
+            <h1>Join My Newsletter</h1>
+            <p>Please enter your email to join</p>
+
+            <label for="email"></label>
+            <input
+              type="text"
+              placeholder="Enter Email"
+              name="email"
+              id="email"
+              required
+            />
+
+            <input type="submit" value="Sign Up" />
+          </div>
+        </form>
+
+        <div class="social-media">
+          <div class="social-media-container">
+          <a href="#" class="fa-brands fa-facebook"></a>
+          <a href="#" class="fa-brands fa-x-twitter"></a>
+          <a href="#" class="fa-brands fa-instagram"></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <h5>Benjamin Young</h5>
+      </div>
+    </footer>
+  </body>
+</html>
